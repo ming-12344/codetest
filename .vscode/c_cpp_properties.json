@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "C (Win32)",
+            "compilerPath": "D:/MingW/mingw64/bin/gcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64",
+            "includePath": [
+                "${workspaceFolder}/**"
+            
+            ]
+        },
+        {
+            "name": "C++ (Win32)",
+            "compilerPath": "D:/MingW/mingw64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ]
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,22 @@
+{
+    "terminal.integrated.profiles.windows": {
+    "Command Prompt": {
+        "path": "cmd.exe",
+        "args": ["/K", "chcp 936"]  
+    }
+},
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "editor.fontSize": 15,
+    "editor.lineHeight": 23,
+    "editor.cursorSmoothCaretAnimation": "on",
+
+
+
+
+
+
+
+
+
+
+}
